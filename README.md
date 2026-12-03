@@ -63,13 +63,12 @@ My CSE research applies computer vision to potato leaf disease classification. I
 ## Selected Projects
 
 - **FileNova Studio** · Browser-based PDF, image, and document workspace with batch workflows and an installable PWA. [Open app](https://filenova-studio.vercel.app/)
-- **AstroByte Health Monitor** · NASA Space Apps 2026 team prototype with simulated crew telemetry and explainable risk indicators. [Try the dashboard](https://astrobyte-health-monitor.vercel.app/#dashboard) · [Source code](https://github.com/meahadi-hasan10/AstroByte-Health-Monitor)
+- **AstroByte Health Monitor** · NASA Space Apps 2026 team prototype with simulated crew telemetry and explainable risk indicators. [Try the dashboard](https://astrobyte-health-monitor.vercel.app/#dashboard)
 - **Smart Bazar BD** · Bilingual market-price tracker for Bangladesh with dated sources, regional comparisons, and grocery planning. [Open app](https://smart-bazarbd.vercel.app/)
 - **ScamGuard BD** · Bengali and English tools for reviewing warning signs in messages, links, screenshots, emails, and QR codes. [Open app](https://scamguard-bd.vercel.app/)
 - **Umrah Code Share** · Independent bilingual community platform for finding, sharing, and reporting Nusuk Umrah invite codes. [Open app](https://nusuk-umrah-codes.vercel.app/)
 - **FileForge BD** · Browser toolbox for PDF and image tasks, with Bengali and English OCR and Bijoy-to-Unicode conversion. [Open app](https://fileforge-bd.vercel.app/)
 
-[Earlier GitHub projects](https://github.com/meahadi-hasan)
 
 ## GitHub Contributions
 
