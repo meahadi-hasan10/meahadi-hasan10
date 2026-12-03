@@ -1,48 +1,69 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.webp">
-  <img alt="Md. Meahadi Hasan | Web Development, Applied ML, and WordPress Open Source" src="./assets/banner-light.webp">
-</picture>
+<p align="center">
+  <img src="./assets/profile-cover.webp" alt="Md. Meahadi Hasan · Full-Stack Development · Applied ML · WordPress Open Source · meahadi.blog" width="1320">
+</p>
 
-**Final-year Computer Science & Engineering student at Pundra University of Science & Technology, Bangladesh.** I build full-stack web applications, study computer vision, and contribute Bengali translations to WordPress.
+<p align="center">
+  <a href="#about-me">About</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#research-and-open-source">Research &amp; Open Source</a> · <a href="#selected-projects">Projects</a> · <a href="#github-contributions">Contributions</a>
+</p>
 
-[**Portfolio**](https://meahadi.blog/) · [**LinkedIn**](https://www.linkedin.com/in/md-meahadi-hasan/) · [**WordPress.org**](https://profiles.wordpress.org/meahadi/)
+## About Me
 
-## Featured project
+<img align="right" src="./assets/coding-workspace.webp" alt="Illustration of a code editor and terminal in violet and cyan" width="172">
 
-### AstroByte Health Monitor
+I’m **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology**, Bangladesh. I build full-stack web applications and enjoy turning everyday problems into tools people can use.
 
-**NASA Space Apps Challenge 2026 · Team lead and AI & full-stack developer**
+My CSE research applies computer vision to potato leaf disease classification. I also contribute to the WordPress community through Bengali localization and the WordPress Photo Directory.
 
-Built with Team AstroByte to explore how a crew could review several health indicators together. The dashboard visualizes simulated telemetry, lets visitors try mission scenarios, and shows how each indicator contributes to an illustrative risk score.
+<br clear="right">
 
-[![AstroByte dashboard showing simulated crew vitals, a health trend chart, and the mission-readiness risk panel](./assets/astrobyte-dashboard.webp)](https://astrobyte-health-monitor.vercel.app/#dashboard)
+## Connect with Me
 
-[**Live dashboard**](https://astrobyte-health-monitor.vercel.app/#dashboard) · [**Source code**](https://github.com/meahadi-hasan10/AstroByte-Health-Monitor)
+<p>
+  <a href="https://meahadi.blog/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5738A8?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-185A9D?style=for-the-badge"></a>
+  <a href="https://profiles.wordpress.org/meahadi/"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress.org-176878?style=for-the-badge&logo=wordpress&logoColor=white"></a>
+</p>
 
-## Computer vision research
+![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
 
-### Potato leaf disease detection in Bangladesh
+## Tech Stack
 
-My CSE thesis explores CNN-based classification of potato leaf images into **early blight**, **healthy**, and **late blight**. I use the confusion matrix and class-level precision, recall, and F1 to examine where the model confuses classes.
+### Programming Languages
 
-![Three labeled PlantVillage potato leaf examples: early blight, healthy, and late blight](./assets/potato-leaf-classes.webp)
+![Python](https://img.shields.io/badge/Python-365E8D?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-665122?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-275A9B?style=flat-square&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-096E83?style=flat-square&logo=dart&logoColor=white)
 
-<sub>Illustrative images from the <a href="https://huggingface.co/datasets/mohanty/PlantVillage">PlantVillage dataset</a> by Sharada P. Mohanty, David P. Hughes, and Marcel Salathé. Resized, labeled, and arranged for this gallery under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</sub>
+**Earlier practice** · Java, C#, and C++
 
-[**Research and projects**](https://meahadi.blog/projects/)
+### Tools & Platforms
 
-## WordPress and open source
+![Git](https://img.shields.io/badge/Git-A84133?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-333349?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-225C96?style=flat-square) ![Google Colab](https://img.shields.io/badge/Google%20Colab-8B4B24?style=flat-square&logo=googlecolab&logoColor=white)
 
-**WordPress Credits Program graduate.** I contribute Bengali localization through Polyglots and the Training Team, and publish photos in the WordPress Photo Directory. WordCamp Central featured my path from university industrial training to community contributions.
+### Web Development
 
-[**WordCamp Central feature**](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/) · [**Contribution archive**](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey)
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | HTML, CSS, React, Vite, Tailwind CSS |
+| **Backend** | Node.js, Express, Flask |
+| **Database & ORM** | PostgreSQL, Prisma |
+| **Mobile** | Flutter, Dart |
 
-## More projects
+### Hosting & Deployment
 
-- **[Team AstroCast](https://github.com/meahadi-hasan10/Nasa-Team-AstroCast)** — NASA Space Apps 2025 weather-planning prototype with location and date queries and sample risk charts. React and TypeScript.
-- **[Flutter Weather App](https://github.com/meahadi-hasan10/weather-app)** — Current conditions, wind, and sunrise and sunset times by city using OpenWeatherMap. Flutter and Dart.
+![Vercel](https://img.shields.io/badge/Vercel-323141?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-116F6E?style=flat-square&logo=netlify&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-5738A8?style=flat-square&logo=githubpages&logoColor=white)
 
-**Tools I use** · React, TypeScript, JavaScript, Python, Flask, WordPress, Flutter, and Dart.
+## Research and Open Source
+
+- **Computer vision research** · CNN-based classification of potato leaves into early blight, healthy, and late blight. [Research and projects](https://meahadi.blog/projects/)
+- **WordPress Credits graduate** · Bengali localization with Polyglots and the Training Team, plus contributions to the WordPress Photo Directory. [Contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
+
+## Selected Projects
+
+- **[AstroByte Health Monitor](https://github.com/meahadi-hasan10/AstroByte-Health-Monitor)** · NASA Space Apps 2026 team prototype with simulated telemetry and explainable risk indicators.
+- **[Team AstroCast](https://github.com/meahadi-hasan10/Nasa-Team-AstroCast)** · NASA Space Apps 2025 prototype for exploring weather risks when planning outdoor events.
+- **[Flutter Weather App](https://github.com/meahadi-hasan10/weather-app)** · City-based current weather, sunrise, and sunset powered by OpenWeatherMap.
 
 [Earlier GitHub projects](https://github.com/meahadi-hasan)
+
+## GitHub Contributions
+
+[**View the contribution graph and last 12 months’ total**](https://github.com/meahadi-hasan10#js-contribution-activity-description)
