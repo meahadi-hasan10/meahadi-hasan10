@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-cover.webp" alt="Md. Meahadi Hasan · Full-Stack Development · Applied ML · WordPress Open Source · meahadi.blog" width="1320">
+  <img src="./assets/technology-enthusiast-cover.webp" alt="Md. Meahadi Hasan · Technology Enthusiast · meahadi.hasan24@gmail.com · meahadi.blog" width="1320">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 ## About Me
 
-<img align="right" src="./assets/coding-workspace.webp" alt="Illustration of a code editor and terminal in violet and cyan" width="172">
+<img align="right" src="./assets/coding-workspace.gif" alt="Animated code editor that types a Python command and displays Build successful" width="172">
 
 I’m **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology**, Bangladesh. I build full-stack web applications and enjoy turning everyday problems into tools people can use.
 
@@ -19,6 +19,7 @@ My CSE research applies computer vision to potato leaf disease classification. I
 ## Connect with Me
 
 <p>
+  <a href="mailto:meahadi.hasan24@gmail.com"><img alt="Email Meahadi Hasan" src="https://img.shields.io/badge/Email-623BB0?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://meahadi.blog/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5738A8?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-185A9D?style=for-the-badge"></a>
   <a href="https://profiles.wordpress.org/meahadi/"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress.org-176878?style=for-the-badge&logo=wordpress&logoColor=white"></a>
