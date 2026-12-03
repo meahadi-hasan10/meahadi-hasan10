@@ -43,10 +43,13 @@ My CSE research applies computer vision to potato leaf disease classification. I
 
 | Area | Technologies |
 | --- | --- |
-| **Frontend** | HTML, CSS, React, Vite, Tailwind CSS |
-| **Backend** | Node.js, Express, Flask |
+| **Frontend** | HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS |
+| **Backend** | Node.js, Express, Flask, FastAPI |
 | **Database & ORM** | PostgreSQL, Prisma |
 | **Mobile** | Flutter, Dart |
+| **Browser applications** | Client-side PDF and image processing, batch workflows, PWA and offline caching |
+| **Testing** | Vitest unit tests, Playwright browser tests, Python API tests |
+| **Localization** | Bengali and English interfaces, WordPress translation workflows |
 
 ### Hosting & Deployment
 
@@ -54,14 +57,17 @@ My CSE research applies computer vision to potato leaf disease classification. I
 
 ## Research and Open Source
 
-- **Computer vision research** · CNN-based classification of potato leaves into early blight, healthy, and late blight. [Research and projects](https://meahadi.blog/projects/)
-- **WordPress Credits graduate** · Bengali localization with Polyglots and the Training Team, plus contributions to the WordPress Photo Directory. [Contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
+- **Potato Leaf Disease Classification** · CSE research on identifying early blight, late blight, and healthy potato leaves. PotatoCare AI brings the VGG16 and custom CNN feature-fusion model to a bilingual web interface using TensorFlow and Keras. [Open PotatoCare AI](https://potato-care-ai.vercel.app/) · [Research summary](https://meahadi.blog/projects/)
+- **My Global WordPress Journey** · WordPress Credits graduate portfolio covering Bengali localization, the WordPress Photo Directory, and my WordCamp Central feature. [View contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 
 ## Selected Projects
 
-- **[AstroByte Health Monitor](https://github.com/meahadi-hasan10/AstroByte-Health-Monitor)** · NASA Space Apps 2026 team prototype with simulated telemetry and explainable risk indicators.
-- **[Team AstroCast](https://github.com/meahadi-hasan10/Nasa-Team-AstroCast)** · NASA Space Apps 2025 prototype for exploring weather risks when planning outdoor events.
-- **[Flutter Weather App](https://github.com/meahadi-hasan10/weather-app)** · City-based current weather, sunrise, and sunset powered by OpenWeatherMap.
+- **FileNova Studio** · Browser-based PDF, image, and document workspace with batch workflows and an installable PWA. [Open app](https://filenova-studio.vercel.app/)
+- **AstroByte Health Monitor** · NASA Space Apps 2026 team prototype with simulated crew telemetry and explainable risk indicators. [Try the dashboard](https://astrobyte-health-monitor.vercel.app/#dashboard) · [Source code](https://github.com/meahadi-hasan10/AstroByte-Health-Monitor)
+- **Smart Bazar BD** · Bilingual market-price tracker for Bangladesh with dated sources, regional comparisons, and grocery planning. [Open app](https://smart-bazarbd.vercel.app/)
+- **ScamGuard BD** · Bengali and English tools for reviewing warning signs in messages, links, screenshots, emails, and QR codes. [Open app](https://scamguard-bd.vercel.app/)
+- **Umrah Code Share** · Independent bilingual community platform for finding, sharing, and reporting Nusuk Umrah invite codes. [Open app](https://nusuk-umrah-codes.vercel.app/)
+- **FileForge BD** · Browser toolbox for PDF and image tasks, with Bengali and English OCR and Bijoy-to-Unicode conversion. [Open app](https://fileforge-bd.vercel.app/)
 
 [Earlier GitHub projects](https://github.com/meahadi-hasan)
 
