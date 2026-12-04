@@ -3,16 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#research-and-open-source">Research &amp; Open Source</a> · <a href="#selected-projects">Projects</a> · <a href="#github-contributions">Contributions</a>
+  <a href="#about-me">About</a> &nbsp;·&nbsp; <a href="#selected-projects">Live projects</a> &nbsp;·&nbsp; <a href="#research-and-open-source">Research &amp; open source</a> &nbsp;·&nbsp; <a href="#skills-in-practice">Skills</a> &nbsp;·&nbsp; <a href="#github-contributions">Contributions</a>
 </p>
 
 ## About Me
 
 <img align="right" src="./assets/coding-workspace.gif" alt="Animated code editor that types a Python command and displays Build successful" width="172">
 
-I’m **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology**, Bangladesh. I build full-stack web applications and enjoy turning everyday problems into tools people can use.
+I’m **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology** in Bangladesh. I build web apps for people who work in Bengali and English, from tools for converting Bangla text to a market-price tracker for grocery planning.
 
-My CSE research applies computer vision to potato leaf disease classification. I also contribute to the WordPress community through Bengali localization and the WordPress Photo Directory.
+My CSE research applies computer vision to potato leaf disease classification. I also translate WordPress into Bengali and contribute photographs to the WordPress Photo Directory.
 
 <br clear="right">
 
@@ -25,51 +25,51 @@ My CSE research applies computer vision to potato leaf disease classification. I
   <a href="https://profiles.wordpress.org/meahadi/"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress.org-176878?style=for-the-badge&logo=wordpress&logoColor=white"></a>
 </p>
 
-![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
+## Selected Projects
 
-## Tech Stack
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-365E8D?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-665122?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-275A9B?style=flat-square&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-096E83?style=flat-square&logo=dart&logoColor=white)
-
-**Earlier practice** · Java, C#, and C++
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-A84133?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-333349?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-225C96?style=flat-square) ![Google Colab](https://img.shields.io/badge/Google%20Colab-8B4B24?style=flat-square&logo=googlecolab&logoColor=white)
-
-### Web Development
-
-| Area | Technologies |
+| Featured project | What you can try |
 | --- | --- |
-| **Frontend** | HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS |
-| **Backend** | Node.js, Express, Flask, FastAPI |
-| **Database & ORM** | PostgreSQL, Prisma |
-| **Mobile** | Flutter, Dart |
-| **Browser applications** | Client-side PDF and image processing, batch workflows, PWA and offline caching |
-| **Testing** | Vitest unit tests, Playwright browser tests, Python API tests |
-| **Localization** | Bengali and English interfaces, WordPress translation workflows |
+| **[FileNova Studio](https://filenova-studio.vercel.app/)** | Explore 83 tools in Bengali and English. Merge PDFs, run a batch workflow or convert Bijoy text to Unicode offline after the first visit. |
+| **[Smart Bazar BD](https://smart-bazarbd.vercel.app/)** | Compare grocery prices across regions of Bangladesh, check the source and date of a price, and plan a shopping list. |
+| **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app/#dashboard)** | Change simulated crew readings and see which signals trigger an alert in Team AstroByte’s NASA Space Apps 2026 prototype. |
 
-### Hosting & Deployment
+### More live apps
 
-![Vercel](https://img.shields.io/badge/Vercel-323141?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-116F6E?style=flat-square&logo=netlify&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-5738A8?style=flat-square&logo=githubpages&logoColor=white)
+- **[DenaPawna · দেনাপাওনা](https://dena-paonabd.vercel.app/)** tracks money and belongings lent, borrowed and returned in a bilingual personal ledger.
+- **[ScamGuard BD](https://scamguard-bd.vercel.app/)** helps Bengali and English speakers review warning signs in messages, links, screenshots and QR codes.
+- **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app/)** is an independent community where people can find, share and report Nusuk invite codes.
+- **[FileForge BD](https://fileforge-bd.vercel.app/)** combines PDF and image tools with Bengali and English OCR and Bijoy-to-Unicode conversion.
 
 ## Research and Open Source
 
-- **Potato Leaf Disease Classification** · CSE research on identifying early blight, late blight, and healthy potato leaves. PotatoCare AI brings the VGG16 and custom CNN feature-fusion model to a bilingual web interface using TensorFlow and Keras. [Open PotatoCare AI](https://potato-care-ai.vercel.app/) · [Research summary](https://meahadi.blog/projects/)
-- **My Global WordPress Journey** · WordPress Credits graduate portfolio covering Bengali localization, the WordPress Photo Directory, and my WordCamp Central feature. [View contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
+**Potato Leaf Disease Classification**  
+For my CSE research, I combine features from VGG16 and a custom CNN to distinguish early blight, late blight and healthy potato leaves. PotatoCare AI makes the model available through a bilingual web interface. [Try PotatoCare AI](https://potato-care-ai.vercel.app/) · [Read the research summary](https://meahadi.blog/projects/)
 
-## Selected Projects
+**My Global WordPress Journey**  
+My WordPress Credits portfolio documents my Bengali translations and Photo Directory contributions. WordCamp Central featured my path from the classroom to the WordPress community. [Explore the contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 
-- **FileNova Studio** · Browser-based PDF, image, and document workspace with batch workflows and an installable PWA. [Open app](https://filenova-studio.vercel.app/)
-- **AstroByte Health Monitor** · NASA Space Apps 2026 team prototype with simulated crew telemetry and explainable risk indicators. [Try the dashboard](https://astrobyte-health-monitor.vercel.app/#dashboard)
-- **Smart Bazar BD** · Bilingual market-price tracker for Bangladesh with dated sources, regional comparisons, and grocery planning. [Open app](https://smart-bazarbd.vercel.app/)
-- **ScamGuard BD** · Bengali and English tools for reviewing warning signs in messages, links, screenshots, emails, and QR codes. [Open app](https://scamguard-bd.vercel.app/)
-- **Umrah Code Share** · Independent bilingual community platform for finding, sharing, and reporting Nusuk Umrah invite codes. [Open app](https://nusuk-umrah-codes.vercel.app/)
-- **FileForge BD** · Browser toolbox for PDF and image tasks, with Bengali and English OCR and Bijoy-to-Unicode conversion. [Open app](https://fileforge-bd.vercel.app/)
+## Skills in Practice
 
+| Area | How I use it |
+| --- | --- |
+| **Web & offline apps** | Next.js and JavaScript for FileNova Studio’s bilingual catalog, browser tools and offline workspace. |
+| **Backend & databases** | Python and PostgreSQL for DenaPawna’s ledger entries, returns and per-currency balances. |
+| **Computer vision** | Python, TensorFlow and Keras for the VGG16 and custom CNN models behind PotatoCare AI. |
+| **Mobile development** | Flutter and Dart for a weather app that shows current conditions and local sunrise and sunset times using OpenWeatherMap. |
+| **Testing & delivery** | GitHub Actions for build and test checks, browser tests for file workflows, and Vercel for production releases. |
+
+<details>
+<summary><strong>Languages, frameworks and tools</strong></summary>
+
+- **Languages** · TypeScript, JavaScript, Python and Dart. Earlier work in Java, C# and C++.
+- **Web** · HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS, Node.js, Express, Flask and FastAPI.
+- **Data & testing** · PostgreSQL, Prisma, Vitest, Playwright and Python API tests.
+- **Development & hosting** · Git, GitHub, VS Code, Google Colab, Vercel, Netlify and GitHub Pages.
+
+</details>
 
 ## GitHub Contributions
 
-[**View the contribution graph and last 12 months’ total**](https://github.com/meahadi-hasan10#js-contribution-activity-description)
+[View my contribution calendar and 12-month total on GitHub](https://github.com/meahadi-hasan10#js-contribution-activity-description)
+
+![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
