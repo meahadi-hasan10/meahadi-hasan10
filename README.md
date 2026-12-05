@@ -16,6 +16,8 @@ My CSE research applies computer vision to potato leaf disease classification. I
 
 <br clear="right">
 
+![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
+
 ## Connect with Me
 
 <p>
@@ -43,33 +45,56 @@ My CSE research applies computer vision to potato leaf disease classification. I
 ## Research and Open Source
 
 **Potato Leaf Disease Classification**  
-For my CSE research, I combine features from VGG16 and a custom CNN to distinguish early blight, late blight and healthy potato leaves. PotatoCare AI makes the model available through a bilingual web interface. [<img src="./assets/links/external.svg" alt=""> Try PotatoCare AI](https://potato-care-ai.vercel.app/) · [<img src="./assets/links/external.svg" alt=""> Read the research summary](https://meahadi.blog/projects/)
+My CSE research explores how computer vision can identify potato leaf diseases. [<img src="./assets/links/external.svg" alt=""> Try PotatoCare AI](https://potato-care-ai.vercel.app/)
 
 **My Global WordPress Journey**  
 My WordPress Credits portfolio documents my Bengali translations and Photo Directory contributions. WordCamp Central featured my path from the classroom to the WordPress community. [<img src="./assets/links/external.svg" alt=""> Explore the contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [<img src="./assets/links/external.svg" alt=""> Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 
 ## Skills in Practice
 
-| Area | How I use it |
-| --- | --- |
-| **Web & offline apps** | Next.js and JavaScript for FileNova Studio’s bilingual catalog, browser tools and offline workspace. |
-| **Backend & databases** | Python and PostgreSQL for DenaPawna’s ledger entries, returns and per-currency balances. |
-| **Computer vision** | Python, TensorFlow and Keras for the VGG16 and custom CNN models behind PotatoCare AI. |
-| **Mobile development** | Flutter and Dart for a weather app that shows current conditions and local sunrise and sunset times using OpenWeatherMap. |
-| **Testing & delivery** | GitHub Actions for build and test checks, browser tests for file workflows, and Vercel for production releases. |
+<p>
+  <img src="./assets/skills/web.svg" alt="" width="24" height="24"> &nbsp;<strong>Web &amp; offline apps</strong><br>
+  Next.js and JavaScript for FileNova Studio’s bilingual catalog, browser tools and offline workspace.
+</p>
+
+<p>
+  <img src="./assets/skills/database.svg" alt="" width="24" height="24"> &nbsp;<strong>Backend &amp; databases</strong><br>
+  Python and PostgreSQL for DenaPawna’s ledger entries, returns and per-currency balances.
+</p>
+
+<p>
+  <img src="./assets/skills/vision.svg" alt="" width="24" height="24"> &nbsp;<strong>Computer vision</strong><br>
+  Python, TensorFlow and Keras for the VGG16 and custom CNN models behind PotatoCare AI.
+</p>
+
+<p>
+  <img src="./assets/skills/mobile.svg" alt="" width="24" height="24"> &nbsp;<strong>Mobile development</strong><br>
+  Flutter and Dart for a weather app that shows current conditions and local sunrise and sunset times using OpenWeatherMap.
+</p>
+
+<p>
+  <img src="./assets/skills/delivery.svg" alt="" width="24" height="24"> &nbsp;<strong>Testing &amp; delivery</strong><br>
+  GitHub Actions for build and test checks, browser tests for file workflows, and Vercel for production releases.
+</p>
 
 <details>
-<summary><strong>Languages, frameworks and tools</strong></summary>
+<summary><img src="./assets/skills/toolkit.svg" alt="" width="24" height="24"> &nbsp;<strong>Languages, frameworks and tools</strong></summary>
 
-- **Languages** · TypeScript, JavaScript, Python and Dart. Earlier work in Java, C# and C++.
-- **Web** · HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS, Node.js, Express, Flask and FastAPI.
-- **Data & testing** · PostgreSQL, Prisma, Vitest, Playwright and Python API tests.
-- **Development & hosting** · Git, GitHub, VS Code, Google Colab, Vercel, Netlify and GitHub Pages.
+| Category | Technologies |
+| --- | --- |
+| <img src="./assets/links/skills.svg" alt="" width="16" height="16"> &nbsp;**Languages** | TypeScript, JavaScript, Python and Dart. Earlier work in Java, C# and C++. |
+| <img src="./assets/skills/web.svg" alt="" width="16" height="16"> &nbsp;**Web** | HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS, Node.js, Express, Flask and FastAPI. |
+| <img src="./assets/skills/database.svg" alt="" width="16" height="16"> &nbsp;**Data & testing** | PostgreSQL, Prisma, Vitest, Playwright and Python API tests. |
+| <img src="./assets/skills/toolkit.svg" alt="" width="16" height="16"> &nbsp;**Development & hosting** | Git, GitHub, VS Code, Google Colab, Vercel, Netlify and GitHub Pages. |
 
 </details>
 
 ## GitHub Contributions
 
+[![GitHub contribution card for meahadi-hasan10 showing total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=meahadi-hasan10&theme=dark&background=101826&border=35415A&ring=A995F4&fire=C5B5FA&currStreakLabel=C5B5FA&sideLabels=F0ECFA&dates=B9B6CC&timezone=Asia%2FDhaka&card_width=520)](https://github.com/meahadi-hasan10#js-contribution-activity-description)
+
 [![View my contribution calendar and 12-month total on GitHub](./assets/links/contributions.svg)](https://github.com/meahadi-hasan10#js-contribution-activity-description)
 
-![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
+---
+
+<p align="center">Made with ❤️ by <a href="https://meahadi.blog/">Meahadi Hasan</a></p>
