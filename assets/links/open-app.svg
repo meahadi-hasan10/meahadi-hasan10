@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="24" viewBox="0 0 92 24">
+  <rect x=".5" y=".5" width="91" height="23" rx="5" fill="#282043" stroke="#684f94"/>
+  <g transform="translate(8 4)"><g fill="none" stroke="#d7c1ff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M8.75 2.6h4.65v4.65m0-4.65L7 9m6.4.6v2.15a1.65 1.65 0 0 1-1.65 1.65h-7.5a1.65 1.65 0 0 1-1.65-1.65v-7.5A1.65 1.65 0 0 1 4.25 2.6H6.4"/></g></g>
+  <text x="31" y="16" fill="#faf8ff" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Open app</text>
+</svg>

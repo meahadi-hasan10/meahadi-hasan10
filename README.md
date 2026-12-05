@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;·&nbsp; <a href="#selected-projects">Live projects</a> &nbsp;·&nbsp; <a href="#research-and-open-source">Research &amp; open source</a> &nbsp;·&nbsp; <a href="#skills-in-practice">Skills</a> &nbsp;·&nbsp; <a href="#github-contributions">Contributions</a>
+  <a href="#about-me"><img src="./assets/links/about.svg" alt=""> About</a> &nbsp;·&nbsp; <a href="#selected-projects"><img src="./assets/links/projects.svg" alt=""> Live projects</a> &nbsp;·&nbsp; <a href="#research-and-open-source"><img src="./assets/links/research.svg" alt=""> Research &amp; open source</a> &nbsp;·&nbsp; <a href="#skills-in-practice"><img src="./assets/links/skills.svg" alt=""> Skills</a> &nbsp;·&nbsp; <a href="#github-contributions"><img src="./assets/links/activity.svg" alt=""> Contributions</a>
 </p>
 
 ## About Me
@@ -19,34 +19,34 @@ My CSE research applies computer vision to potato leaf disease classification. I
 ## Connect with Me
 
 <p>
-  <a href="mailto:meahadi.hasan24@gmail.com"><img alt="Email Meahadi Hasan" src="https://img.shields.io/badge/Email-623BB0?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
-  <a href="https://meahadi.blog/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5738A8?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-185A9D?style=for-the-badge"></a>
-  <a href="https://profiles.wordpress.org/meahadi/"><img alt="WordPress.org" src="https://img.shields.io/badge/WordPress.org-176878?style=for-the-badge&logo=wordpress&logoColor=white"></a>
+  <a href="mailto:meahadi.hasan24@gmail.com"><img src="./assets/links/email.svg" alt="Email Meahadi Hasan"></a>
+  <a href="https://meahadi.blog/"><img src="./assets/links/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img src="./assets/links/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://profiles.wordpress.org/meahadi/"><img src="./assets/links/wordpress.svg" alt="WordPress.org profile"></a>
 </p>
 
 ## Selected Projects
 
 | Featured project | What you can try |
 | --- | --- |
-| **[FileNova Studio](https://filenova-studio.vercel.app/)** | Explore 83 tools in Bengali and English. Merge PDFs, run a batch workflow or convert Bijoy text to Unicode offline after the first visit. |
-| **[Smart Bazar BD](https://smart-bazarbd.vercel.app/)** | Compare grocery prices across regions of Bangladesh, check the source and date of a price, and plan a shopping list. |
-| **[AstroByte Health Monitor](https://astrobyte-health-monitor.vercel.app/#dashboard)** | Change simulated crew readings and see which signals trigger an alert in Team AstroByte’s NASA Space Apps 2026 prototype. |
+| **FileNova Studio**<br>[![Open FileNova Studio](./assets/links/open-app.svg)](https://filenova-studio.vercel.app/) | Explore 83 tools in Bengali and English. Merge PDFs, run a batch workflow or convert Bijoy text to Unicode offline after the first visit. |
+| **Smart Bazar BD**<br>[![Open Smart Bazar BD](./assets/links/open-app.svg)](https://smart-bazarbd.vercel.app/) | Compare grocery prices across regions of Bangladesh, check the source and date of a price, and plan a shopping list. |
+| **AstroByte Health Monitor**<br>[![Open AstroByte Health Monitor dashboard](./assets/links/open-dashboard.svg)](https://astrobyte-health-monitor.vercel.app/#dashboard) | Change simulated crew readings and see which signals trigger an alert in Team AstroByte’s NASA Space Apps 2026 prototype. |
 
 ### More live apps
 
-- **[DenaPawna · দেনাপাওনা](https://dena-paonabd.vercel.app/)** tracks money and belongings lent, borrowed and returned in a bilingual personal ledger.
-- **[ScamGuard BD](https://scamguard-bd.vercel.app/)** helps Bengali and English speakers review warning signs in messages, links, screenshots and QR codes.
-- **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app/)** is an independent community where people can find, share and report Nusuk invite codes.
-- **[FileForge BD](https://fileforge-bd.vercel.app/)** combines PDF and image tools with Bengali and English OCR and Bijoy-to-Unicode conversion.
+- [<img src="./assets/links/external.svg" alt=""> **DenaPawna · দেনাপাওনা**](https://dena-paonabd.vercel.app/) tracks money and belongings lent, borrowed and returned in a bilingual personal ledger.
+- [<img src="./assets/links/external.svg" alt=""> **ScamGuard BD**](https://scamguard-bd.vercel.app/) helps Bengali and English speakers review warning signs in messages, links, screenshots and QR codes.
+- [<img src="./assets/links/external.svg" alt=""> **Umrah Code Share**](https://nusuk-umrah-codes.vercel.app/) is an independent community where people can find, share and report Nusuk invite codes.
+- [<img src="./assets/links/external.svg" alt=""> **FileForge BD**](https://fileforge-bd.vercel.app/) combines PDF and image tools with Bengali and English OCR and Bijoy-to-Unicode conversion.
 
 ## Research and Open Source
 
 **Potato Leaf Disease Classification**  
-For my CSE research, I combine features from VGG16 and a custom CNN to distinguish early blight, late blight and healthy potato leaves. PotatoCare AI makes the model available through a bilingual web interface. [Try PotatoCare AI](https://potato-care-ai.vercel.app/) · [Read the research summary](https://meahadi.blog/projects/)
+For my CSE research, I combine features from VGG16 and a custom CNN to distinguish early blight, late blight and healthy potato leaves. PotatoCare AI makes the model available through a bilingual web interface. [<img src="./assets/links/external.svg" alt=""> Try PotatoCare AI](https://potato-care-ai.vercel.app/) · [<img src="./assets/links/external.svg" alt=""> Read the research summary](https://meahadi.blog/projects/)
 
 **My Global WordPress Journey**  
-My WordPress Credits portfolio documents my Bengali translations and Photo Directory contributions. WordCamp Central featured my path from the classroom to the WordPress community. [Explore the contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
+My WordPress Credits portfolio documents my Bengali translations and Photo Directory contributions. WordCamp Central featured my path from the classroom to the WordPress community. [<img src="./assets/links/external.svg" alt=""> Explore the contribution archive](https://github.com/meahadi-hasan10/My-Global-WordPress-Journey) · [<img src="./assets/links/external.svg" alt=""> Read the WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 
 ## Skills in Practice
 
@@ -70,6 +70,6 @@ My WordPress Credits portfolio documents my Bengali translations and Photo Direc
 
 ## GitHub Contributions
 
-[View my contribution calendar and 12-month total on GitHub](https://github.com/meahadi-hasan10#js-contribution-activity-description)
+[![View my contribution calendar and 12-month total on GitHub](./assets/links/contributions.svg)](https://github.com/meahadi-hasan10#js-contribution-activity-description)
 
 ![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
