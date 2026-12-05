@@ -17,5 +17,5 @@
     </defs>
   </svg>
   <text x="34" y="50" text-anchor="middle" fill="#242b3a" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.5">Next.js</text>
-  <text x="34" y="62" text-anchor="middle" fill="#242b3a" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.5">App Router</text>
+  <text x="34" y="62" text-anchor="middle" fill="#242b3a" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.5" textLength="59" lengthAdjust="spacingAndGlyphs">App Router</text>
 </svg>
