@@ -1,22 +1,23 @@
 <p align="center">
-  <img src="./assets/technology-enthusiast-cover.webp" alt="Md. Meahadi Hasan · Technology Enthusiast · meahadi.hasan24@gmail.com · meahadi.blog" width="1320">
+  <picture>
+    <source media="(max-width: 575px)" srcset="./assets/technology-enthusiast-cover-mobile.webp">
+    <img src="./assets/technology-enthusiast-cover.webp" alt="Md. Meahadi Hasan · Technology Enthusiast · meahadi.hasan24@gmail.com · meahadi.blog" width="1680">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="./assets/links/about.svg" alt=""> About</a> &nbsp;·&nbsp; <a href="#selected-projects"><img src="./assets/links/projects.svg" alt=""> Live projects</a> &nbsp;·&nbsp; <a href="#research-and-open-source"><img src="./assets/links/research.svg" alt=""> Research &amp; open source</a> &nbsp;·&nbsp; <a href="#skills-in-practice"><img src="./assets/links/skills.svg" alt=""> Skills</a> &nbsp;·&nbsp; <a href="#github-contributions"><img src="./assets/links/activity.svg" alt=""> Contributions</a>
+  <a href="#about-me"><img src="./assets/links/about.svg" alt="" width="16" height="16">&nbsp;About</a> &nbsp; <a href="#selected-projects"><img src="./assets/links/projects.svg" alt="" width="16" height="16">&nbsp;Live&nbsp;projects</a> &nbsp; <a href="#research-and-open-source"><img src="./assets/links/research.svg" alt="" width="16" height="16">&nbsp;Research&nbsp;&amp;&nbsp;open&nbsp;source</a> &nbsp; <a href="#skills-in-practice"><img src="./assets/links/skills.svg" alt="" width="16" height="16">&nbsp;Skills</a> &nbsp; <a href="#github-contributions"><img src="./assets/links/activity.svg" alt="" width="16" height="16">&nbsp;Contributions</a>
 </p>
 
 ## About Me
-
-<img align="right" src="./assets/coding-workspace.gif" alt="Animated code editor that types a Python command and displays Build successful" width="172">
 
 I’m **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology** in Bangladesh. I build web apps for people who work in Bengali and English, from tools for converting Bangla text to a market-price tracker for grocery planning.
 
 My CSE research applies computer vision to potato leaf disease classification. I also translate WordPress into Bengali and contribute photographs to the WordPress Photo Directory.
 
-<br clear="right">
-
 ![Profile views](https://komarev.com/ghpvc/?username=meahadi-hasan10&label=Profile%20views&color=5738a8&style=flat-square)
+
+<img src="./assets/coding-workspace.gif" alt="Animated code editor that types a Python command and displays Build successful" width="152">
 
 ## Connect with Me
 
@@ -29,11 +30,17 @@ My CSE research applies computer vision to potato leaf disease classification. I
 
 ## Selected Projects
 
-| Featured project | What you can try |
-| --- | --- |
-| **FileNova Studio**<br>[![Open FileNova Studio](./assets/links/open-app.svg)](https://filenova-studio.vercel.app/) | Explore 83 tools in Bengali and English. Merge PDFs, run a batch workflow or convert Bijoy text to Unicode offline after the first visit. |
-| **Smart Bazar BD**<br>[![Open Smart Bazar BD](./assets/links/open-app.svg)](https://smart-bazarbd.vercel.app/) | Compare grocery prices across regions of Bangladesh, check the source and date of a price, and plan a shopping list. |
-| **AstroByte Health Monitor**<br>[![Open AstroByte Health Monitor dashboard](./assets/links/open-dashboard.svg)](https://astrobyte-health-monitor.vercel.app/#dashboard) | Change simulated crew readings and see which signals trigger an alert in Team AstroByte’s NASA Space Apps 2026 prototype. |
+**FileNova Studio**  
+Explore 83 tools in Bengali and English. Merge PDFs, run a batch workflow or convert Bijoy text to Unicode offline after the first visit.  
+[![Open FileNova Studio](./assets/links/open-app.svg)](https://filenova-studio.vercel.app/)
+
+**Smart Bazar BD**  
+Compare grocery prices across regions of Bangladesh, check the source and date of a price, and plan a shopping list.  
+[![Open Smart Bazar BD](./assets/links/open-app.svg)](https://smart-bazarbd.vercel.app/)
+
+**AstroByte Health Monitor**  
+Change simulated crew readings and see which signals trigger an alert in Team AstroByte’s NASA Space Apps 2026 prototype.  
+[![Open AstroByte Health Monitor dashboard](./assets/links/open-dashboard.svg)](https://astrobyte-health-monitor.vercel.app/#dashboard)
 
 ### More live apps
 
@@ -80,18 +87,27 @@ My WordPress Credits portfolio documents my Bengali translations and Photo Direc
 <details>
 <summary><img src="./assets/skills/toolkit.svg" alt="" width="24" height="24"> &nbsp;<strong>Languages, frameworks and tools</strong></summary>
 
-| Category | Technologies |
-| --- | --- |
-| <img src="./assets/links/skills.svg" alt="" width="16" height="16"> &nbsp;**Languages** | TypeScript, JavaScript, Python and Dart. Earlier work in Java, C# and C++. |
-| <img src="./assets/skills/web.svg" alt="" width="16" height="16"> &nbsp;**Web** | HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS, Node.js, Express, Flask and FastAPI. |
-| <img src="./assets/skills/database.svg" alt="" width="16" height="16"> &nbsp;**Data & testing** | PostgreSQL, Prisma, Vitest, Playwright and Python API tests. |
-| <img src="./assets/skills/toolkit.svg" alt="" width="16" height="16"> &nbsp;**Development & hosting** | Git, GitHub, VS Code, Google Colab, Vercel, Netlify and GitHub Pages. |
+- <img src="./assets/links/skills.svg" alt="" width="16" height="16"> **Languages**  
+  TypeScript, JavaScript, Python and Dart. Earlier work in Java, C# and C++.
+- <img src="./assets/skills/web.svg" alt="" width="16" height="16"> **Web**  
+  HTML, CSS, React, Next.js App Router, Vite, Tailwind CSS, Node.js, Express, Flask and FastAPI.
+- <img src="./assets/skills/database.svg" alt="" width="16" height="16"> **Data & testing**  
+  PostgreSQL, Prisma, Vitest, Playwright and Python API tests.
+- <img src="./assets/skills/toolkit.svg" alt="" width="16" height="16"> **Development & hosting**  
+  Git, GitHub, VS Code, Google Colab, Vercel, Netlify and GitHub Pages.
 
 </details>
 
 ## GitHub Contributions
 
-[![GitHub contribution card for meahadi-hasan10 showing total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=meahadi-hasan10&theme=dark&background=101826&border=35415A&ring=A995F4&fire=C5B5FA&currStreakLabel=C5B5FA&sideLabels=F0ECFA&dates=B9B6CC&timezone=Asia%2FDhaka&card_width=520)](https://github.com/meahadi-hasan10#js-contribution-activity-description)
+<p>
+  <a href="https://github.com/meahadi-hasan10#js-contribution-activity-description">
+    <picture>
+      <source media="(max-width: 575px)" srcset="https://streak-stats.demolab.com/?user=meahadi-hasan10&amp;theme=dark&amp;background=101826&amp;border=35415A&amp;ring=A995F4&amp;fire=C5B5FA&amp;currStreakLabel=C5B5FA&amp;sideLabels=F0ECFA&amp;dates=B9B6CC&amp;timezone=Asia%2FDhaka&amp;card_width=380&amp;disable_animations=true">
+      <img src="https://streak-stats.demolab.com/?user=meahadi-hasan10&amp;theme=dark&amp;background=101826&amp;border=35415A&amp;ring=A995F4&amp;fire=C5B5FA&amp;currStreakLabel=C5B5FA&amp;sideLabels=F0ECFA&amp;dates=B9B6CC&amp;timezone=Asia%2FDhaka&amp;card_width=520" alt="GitHub contribution card for meahadi-hasan10 showing total contributions, current streak and longest streak" width="520">
+    </picture>
+  </a>
+</p>
 
 [![View my contribution calendar and 12-month total on GitHub](./assets/links/contributions.svg)](https://github.com/meahadi-hasan10#js-contribution-activity-description)
 
