@@ -19,10 +19,10 @@ My CSE research applies computer vision to potato leaf disease classification. I
 ## Connect with Me
 
 <p>
-  <a href="mailto:meahadi.hasan24@gmail.com"><img src="./assets/badges/contact-email.svg" alt="Email Meahadi Hasan"></a>
-  <a href="https://meahadi.blog/"><img src="./assets/badges/contact-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img src="./assets/badges/contact-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://profiles.wordpress.org/meahadi/"><img src="./assets/badges/contact-wordpress.svg" alt="WordPress.org profile"></a>
+  <a href="mailto:meahadi.hasan24@gmail.com"><img src="./assets/logo-tiles/contact-email.svg" alt="Email Meahadi Hasan"></a>
+  <a href="https://meahadi.blog/"><img src="./assets/logo-tiles/contact-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan/"><img src="./assets/logo-tiles/contact-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://profiles.wordpress.org/meahadi/"><img src="./assets/logo-tiles/contact-wordpress.svg" alt="WordPress.org profile"></a>
 </p>
 
 ## Selected Projects
@@ -85,53 +85,53 @@ My WordPress Credits portfolio documents my Bengali translations and Photo Direc
 <summary><img src="./assets/skills/toolkit.svg" alt="" width="24" height="24"> &nbsp;<strong>Languages, frameworks and tools</strong></summary>
 
 <p><img src="./assets/links/skills.svg" alt="" width="16" height="16"> <strong>Languages</strong><br>
-<img src="./assets/badges/typescript.svg" alt="TypeScript">
-<img src="./assets/badges/javascript.svg" alt="JavaScript">
-<img src="./assets/badges/python.svg" alt="Python">
-<img src="./assets/badges/dart.svg" alt="Dart">
+<img src="./assets/logo-tiles/typescript.svg" alt="TypeScript">
+<img src="./assets/logo-tiles/javascript.svg" alt="JavaScript">
+<img src="./assets/logo-tiles/python.svg" alt="Python">
+<img src="./assets/logo-tiles/dart.svg" alt="Dart">
 </p>
 
 <p><img src="./assets/links/skills.svg" alt="" width="16" height="16"> <strong>Earlier work</strong><br>
-<img src="./assets/badges/java.svg" alt="Java">
-<img src="./assets/badges/csharp.svg" alt="C#">
-<img src="./assets/badges/cplusplus.svg" alt="C++">
+<img src="./assets/logo-tiles/java.svg" alt="Java">
+<img src="./assets/logo-tiles/csharp.svg" alt="C#">
+<img src="./assets/logo-tiles/cplusplus.svg" alt="C++">
 </p>
 
 <p><img src="./assets/skills/web.svg" alt="" width="16" height="16"> <strong>Web · Front-end</strong><br>
-<img src="./assets/badges/html.svg" alt="HTML">
-<img src="./assets/badges/css.svg" alt="CSS">
-<img src="./assets/badges/react.svg" alt="React">
-<img src="./assets/badges/nextjs.svg" alt="Next.js App Router">
-<img src="./assets/badges/vite.svg" alt="Vite">
-<img src="./assets/badges/tailwind.svg" alt="Tailwind CSS">
+<img src="./assets/logo-tiles/html.svg" alt="HTML">
+<img src="./assets/logo-tiles/css.svg" alt="CSS">
+<img src="./assets/logo-tiles/react.svg" alt="React">
+<img src="./assets/logo-tiles/nextjs.svg" alt="Next.js App Router">
+<img src="./assets/logo-tiles/vite.svg" alt="Vite">
+<img src="./assets/logo-tiles/tailwind.svg" alt="Tailwind CSS">
 </p>
 
 <p><img src="./assets/skills/web.svg" alt="" width="16" height="16"> <strong>Web · Back-end</strong><br>
-<img src="./assets/badges/nodejs.svg" alt="Node.js">
-<img src="./assets/badges/express.svg" alt="Express">
-<img src="./assets/badges/flask.svg" alt="Flask">
-<img src="./assets/badges/fastapi.svg" alt="FastAPI">
+<img src="./assets/logo-tiles/nodejs.svg" alt="Node.js">
+<img src="./assets/logo-tiles/express.svg" alt="Express">
+<img src="./assets/logo-tiles/flask.svg" alt="Flask">
+<img src="./assets/logo-tiles/fastapi.svg" alt="FastAPI">
 </p>
 
 <p><img src="./assets/skills/database.svg" alt="" width="16" height="16"> <strong>Data &amp; testing</strong><br>
-<img src="./assets/badges/postgresql.svg" alt="PostgreSQL">
-<img src="./assets/badges/prisma.svg" alt="Prisma">
-<img src="./assets/badges/vitest.svg" alt="Vitest">
-<img src="./assets/badges/playwright.svg" alt="Playwright">
-<img src="./assets/badges/python-tests.svg" alt="Python API tests">
+<img src="./assets/logo-tiles/postgresql.svg" alt="PostgreSQL">
+<img src="./assets/logo-tiles/prisma.svg" alt="Prisma">
+<img src="./assets/logo-tiles/vitest.svg" alt="Vitest">
+<img src="./assets/logo-tiles/playwright.svg" alt="Playwright">
+<img src="./assets/logo-tiles/python-tests.svg" alt="Python API tests">
 </p>
 
 <p><img src="./assets/skills/toolkit.svg" alt="" width="16" height="16"> <strong>Tools &amp; Platforms</strong><br>
-<img src="./assets/badges/git.svg" alt="Git">
-<img src="./assets/badges/github.svg" alt="GitHub">
-<img src="./assets/badges/vscode.svg" alt="VS Code">
-<img src="./assets/badges/colab.svg" alt="Google Colab">
+<img src="./assets/logo-tiles/git.svg" alt="Git">
+<img src="./assets/logo-tiles/github.svg" alt="GitHub">
+<img src="./assets/logo-tiles/vscode.svg" alt="VS Code">
+<img src="./assets/logo-tiles/colab.svg" alt="Google Colab">
 </p>
 
 <p><img src="./assets/skills/delivery.svg" alt="" width="16" height="16"> <strong>Hosting &amp; Deployment</strong><br>
-<img src="./assets/badges/vercel.svg" alt="Vercel">
-<img src="./assets/badges/netlify.svg" alt="Netlify">
-<img src="./assets/badges/github-pages.svg" alt="GitHub Pages">
+<img src="./assets/logo-tiles/vercel.svg" alt="Vercel">
+<img src="./assets/logo-tiles/netlify.svg" alt="Netlify">
+<img src="./assets/logo-tiles/github-pages.svg" alt="GitHub Pages">
 </p>
 
 </details>

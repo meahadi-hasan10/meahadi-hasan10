@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68">
+  <!-- Brand artwork attribution: ../badges/NOTICE.md -->
+  <rect width="68" height="68" rx="6" fill="#edf2f8"/>
+  <svg viewBox="0 0 20 20" x="18" y="7" width="32" height="32">
+    <g fill="none" stroke="#5b36a5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="4.5" width="16" height="11" rx="2" />
+      <path d="m3 6 5.7 4.7a2 2 0 0 0 2.6 0L17 6" />
+    </g>
+  </svg>
+  <text x="34" y="56" text-anchor="middle" fill="#242b3a" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="10.5">Email</text>
+</svg>
