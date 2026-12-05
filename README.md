@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 575px)" srcset="./assets/technology-enthusiast-cover-mobile.webp">
-    <img src="./assets/technology-enthusiast-cover.webp" alt="Md. Meahadi Hasan · Technology Enthusiast · meahadi.hasan24@gmail.com · meahadi.blog" width="1680">
-  </picture>
+  <img src="./assets/technology-enthusiast-cover.webp" alt="Md. Meahadi Hasan · Technology Enthusiast · meahadi.hasan24@gmail.com · meahadi.blog" width="1320">
 </p>
 
 <p align="center">
